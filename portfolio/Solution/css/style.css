@@ -4522,6 +4522,7 @@ textarea {
   -webkit-text-fill-color: transparent;
   text-decoration: none;
 }
+
 .site-footer .develop img {
   opacity: 0.5;
 }
@@ -5221,7 +5222,7 @@ ul.CTAs a {
 .float-rsp-btn {
   position: fixed;
   right: 15px;
-  bottom: 0;
+  bottom: 15px;
 }
 
 .section-page-title {

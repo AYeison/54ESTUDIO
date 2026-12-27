@@ -104,6 +104,22 @@
       ],
       device: 'desktop',
     },
+    {
+      name: 'Home Solution',
+      short: 'Solution',
+      desc: 'Servicios de reparaciones para el hogar.',
+      tag: 'Pedidos, Contacto',
+      dir: 'solution',
+      accent: '#E4707E',
+      pages: [
+        ['Inicio', 'index.html'],
+        ['Productos', 'productos.html'],
+        ['Recetas', 'recetas.html'],
+        ['Quiénes somos', 'quienes-somos.html'],
+        ['Contacto', 'contactanos.html'],
+      ],
+      device: 'desktop',
+    },
   ]
 
   // Tamaños lógicos por dispositivo: el iframe se dibuja a este tamaño y el
