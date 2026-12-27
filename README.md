@@ -19,8 +19,7 @@ La demo 3D vive en
 | Demo | Descripción | Estado | Acento |
 | --- | --- | --- | --- |
 | [ATELIER NOIR](https://ayeison.github.io/fittyfourteam-portafolio/demos/atelier-noir/) | Moda editorial en 3D: prenda escultórica procedural, scroll-driven y configurador de variantes (R3F + GSAP) | Completa | Cobre `#B87333` |
-| [MONO](https://ayeison.github.io/fittyfourteam-portafolio/demos/mono/) | SaaS de productividad, dashboard oscuro | Portada | Menta `#6EE7C8` |
-| [CASA LUZ](https://ayeison.github.io/fittyfourteam-portafolio/demos/casa-luz/) | Restaurante de autor, hero con luz baja | Portada | Ámbar `#D9A05B` |
+| [PROYECTOS](https://ayeison.github.io/fittyfourteam-portafolio/portfolio) |  | Completa |
 
 ## Estructura del repositorio (rama `main`)
 
