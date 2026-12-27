@@ -39,6 +39,21 @@
       device: 'desktop',
     },
     {
+      name: 'Home Solution',
+      short: 'Solution',
+      desc: 'Servicios de reparaciones para el hogar.',
+      tag: 'Pedidos, Contacto',
+      dir: 'Solution',
+      accent: '#021133',
+      pages: [
+        ['Inicio', 'index.html'],
+        ['Galeria', 'gallery.html'],
+        ['Quiénes somos', 'about.html'],
+        ['Contacto', 'contact.html'],
+      ],
+      device: 'desktop',
+    },
+    {
       name: 'BIOBIO Technology',
       short: 'BIOBIO',
       desc: 'Tienda de tecnología con modo claro/oscuro, búsqueda, filtros, favoritos, carrito local, galería de producto y checkout de demostración.',
@@ -104,6 +119,7 @@
       ],
       device: 'desktop',
     },
+    
   ]
 
   // Tamaños lógicos por dispositivo: el iframe se dibuja a este tamaño y el
