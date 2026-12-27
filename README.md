@@ -19,7 +19,7 @@ La demo 3D vive en
 | Demo | Descripción | Estado | Acento |
 | --- | --- | --- | --- |
 | [ATELIER NOIR](https://ayeison.github.io/fittyfourteam-portafolio/demos/atelier-noir/) | Moda editorial en 3D: prenda escultórica procedural, scroll-driven y configurador de variantes (R3F + GSAP) | Completa | Cobre `#B87333` |
-| [PROYECTOS](https://ayeison.github.io/fittyfourteam-portafolio/portfolio) |  | Completa |
+| [PROYECTOS](https://ayeison.github.io/fittyfourteam-portafolio/portfolio) | Trabajos terminados y entregados a clientes (Las webs mostradas son una recreación del producto original) | Completa |
 
 ## Estructura del repositorio (rama `main`)
 

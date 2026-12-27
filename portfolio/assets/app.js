@@ -43,7 +43,7 @@
       short: 'Solution',
       desc: 'Servicios de reparaciones para el hogar.',
       tag: 'Pedidos, Contacto',
-      dir: 'solution',
+      dir: 'Solution',
       accent: '#021133',
       pages: [
         ['Inicio', 'index.html'],
