@@ -26,6 +26,7 @@ La demo 3D vive en
 ```
 lobby/                      → fuente del lobby (index.html + planes.html + assets/ + demos/)
 lobby/assets/brand/         → logos e isotipos LiV (PNG, con fallback SVG inline)
+lobby/assets/illustrations/ → ilustraciones SVG de planes, lecciones y quiz
 atelier-noir/               → código fuente de la demo ATELIER NOIR (React + Vite)
 ```
 

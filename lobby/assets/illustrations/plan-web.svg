@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Página web en preparación</title>
+  <rect width="640" height="360" fill="#0D0D0D"/>
+  <path d="M32 56V32h24M584 32h24v24M32 304v24h24M584 328h24v-24" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="90" y="65" width="460" height="230" rx="8" fill="#141414" stroke="#8A919E" stroke-width="3"/>
+  <path d="M90 105h460" stroke="#6E7582" stroke-width="2"/>
+  <circle cx="120" cy="85" r="5" fill="#00D2C4"/>
+  <circle cx="140" cy="85" r="5" fill="#6E7582"/>
+  <circle cx="160" cy="85" r="5" fill="#6E7582"/>
+  <rect x="120" y="135" width="90" height="130" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <path d="M138 158h54M138 180h54M138 202h35" stroke="#8A919E" stroke-width="3" stroke-linecap="round"/>
+  <rect x="240" y="135" width="260" height="45" fill="none" stroke="#00D2C4" stroke-width="2"/>
+  <path d="M258 157h110" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <rect x="240" y="200" width="120" height="65" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="380" y="200" width="120" height="65" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <path d="M258 225h70M398 225h70M258 245h45M398 245h45" stroke="#8A919E" stroke-width="3" stroke-linecap="round"/>
+  <path d="m475 245 42 22-20 5-8 20z" fill="#00D2C4"/>
+</svg>
