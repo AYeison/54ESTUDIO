@@ -470,7 +470,7 @@
   // scrollear dentro hasta su borde antes de saltar. Desactivado con
   // reduced-motion.
   // ------------------------------------------------------------------
-  if (!reduced) {
+  if (!reduced && reelTrack) {
     const sections = [...document.querySelectorAll('main > section')]
     let reelLock = false
     const vh = () => window.innerHeight
