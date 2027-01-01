@@ -29,6 +29,11 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 
 ## Registro de cambios
 
+### 2027-01-01 — Sincronización del marcador vertical
+
+- Actualizada la navegación lateral con todas las secciones del lobby en orden de documento y etiquetas accesibles.
+- Sincronizado el marcador activo con el scroll, incluidos beneficios, tecnologías, FAQ y el final de la página.
+
 ### 2027-01-01 — Nueva sección de equipo
 
 - Convertida la sección de fundador en `#equipo`, con Yeison Arms como CO-Fundador / Dev y Javier Torrealba como CO-Fundador / Marketing.
