@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Planes de servicio — 54 ESTUDIO</title>
-  <meta name="description" content="Planes de servicio de 54 ESTUDIO. Conoce Emprendedor WhatsApp: configuración profesional en 5 días y pago único." />
+  <meta name="description" content="Recorrido didáctico de Emprendedor WhatsApp: cinco lecciones para entender el plan, su entrega y sus resultados." />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#0D0D0D" />
   <link rel="icon" type="image/svg+xml" href="./assets/brand/liv-favicon.svg" />
@@ -14,6 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/style.css" />
   <link rel="stylesheet" href="./assets/planes.css" />
+  <link rel="stylesheet" href="./assets/course.css" />
 </head>
 <body class="plans-page">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -47,14 +48,19 @@
         <span class="ornament" aria-hidden="true"></span>
         <p class="plans-hero-kicker mono">Servicios · 54 ESTUDIO</p>
         <h1 class="section-title" id="planes-title">Planes de servicio</h1>
-        <p class="section-note">Conoce el alcance, la entrega y el precio de cada plan antes de empezar.</p>
+        <p class="section-note">Conoce el alcance, la entrega y el precio de cada plan antes de empezar. Un recorrido de 5 lecciones para entender el plan, su entrega y lo que puedes lograr.</p>
+      </div>
+      <div class="course-intro">
+        <p class="course-intro-kicker mono">Aprende · Practica · Comprueba</p>
+        <p>Avanza a tu ritmo, marca cada lección como completada y pon a prueba lo aprendido al final.</p>
+        <a class="btn-gen" href="#leccion-1" data-start-course>Iniciar recorrido <span aria-hidden="true">→</span></a>
       </div>
       <a class="section-cta plans-back" href="./index.html#planes"><span aria-hidden="true">←</span> Volver al lobby</a>
     </section>
 
-    <section class="plan-detail" id="emprendedor-whatsapp" aria-labelledby="whatsapp-plan-title">
+    <section class="plan-detail course" id="emprendedor-whatsapp" aria-labelledby="whatsapp-plan-title">
       <div class="plan-detail-inner">
-        <article class="plan-detail-card">
+        <article class="plan-detail-card course-card">
           <header class="plan-detail-header">
             <p class="plan-detail-kicker mono">Plan 01 · Producto de entrada</p>
             <h2 class="plan-detail-title" id="whatsapp-plan-title">Emprendedor WhatsApp</h2>
@@ -62,140 +68,278 @@
             <p class="plan-detail-lead"><strong>Sin web. Sin aprender tecnología. Sin pagar mensualidad.</strong></p>
           </header>
 
-          <section class="plan-detail-section" aria-labelledby="plan-problema">
-            <h3 id="plan-problema">El problema</h3>
-            <p>Vendes por WhatsApp, pero tu perfil se ve improvisado:</p>
-            <ul class="plan-list">
-              <li>Envías fotos sueltas porque no tienes catálogo.</li>
-              <li>Respondes el mismo precio veinte veces al día.</li>
-              <li>Mezclas tu WhatsApp personal con tus ventas.</li>
-              <li>Llevas tus cuentas en un cuaderno y no sabes cuánto ganas realmente.</li>
-              <li>Pierdes clientes porque dudan de tu negocio.</li>
-            </ul>
-            <p><strong>No es que vendas mal. Es que tu WhatsApp no está listo para vender.</strong></p>
-          </section>
+          <div class="course-shell" data-course>
+            <aside class="course-sidebar" aria-label="Progreso del recorrido">
+              <p class="course-sidebar-title mono">Tu recorrido</p>
+              <div class="course-progress" role="progressbar" aria-label="Lecciones completadas" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" data-progress>
+                <span data-progress-bar></span>
+              </div>
+              <p class="course-progress-text" data-progress-text>0 de 5 lecciones completadas</p>
+              <nav aria-label="Lecciones del plan">
+                <ol class="course-nav-list">
+                  <li><a href="#leccion-1" data-lesson-link="0" aria-current="step"><span class="mono">01</span><span>Diagnóstico</span></a></li>
+                  <li><a href="#leccion-2" data-lesson-link="1"><span class="mono">02</span><span>Configuración</span></a></li>
+                  <li><a href="#leccion-3" data-lesson-link="2"><span class="mono">03</span><span>Implementación</span></a></li>
+                  <li><a href="#leccion-4" data-lesson-link="3"><span class="mono">04</span><span>Resultados</span></a></li>
+                  <li><a href="#leccion-5" data-lesson-link="4"><span class="mono">05</span><span>Dudas y práctica</span></a></li>
+                </ol>
+              </nav>
+              <p class="course-completion" data-course-completion role="status" aria-live="polite"></p>
+            </aside>
 
-          <section class="plan-detail-section" aria-labelledby="plan-solucion">
-            <h3 id="plan-solucion">La solución</h3>
-            <p>En <strong>5 días hábiles</strong> dejo tu WhatsApp Business configurado, profesional y listo para vender:</p>
-            <ul class="plan-list">
-              <li>Perfil de empresa con logo, descripción, horario y ubicación.</li>
-              <li>Catálogo con hasta 20 productos organizados.</li>
-              <li>10 respuestas rápidas para las preguntas de siempre.</li>
-              <li>Sistema de etiquetas para seguir a cada cliente.</li>
-              <li>Guía de 7 estados que venden.</li>
-              <li>Sistema para pedir y publicar reseñas.</li>
-              <li><strong>1 mes gratis de Deunapp</strong> para controlar ventas, inventario y ganancias desde el chat.</li>
-            </ul>
-          </section>
+            <div class="course-main">
+              <section class="lesson" id="leccion-1" data-lesson="0" aria-labelledby="leccion-1-title">
+                <header class="lesson-header">
+                  <p class="lesson-kicker mono">Lección 01 · Diagnóstico</p>
+                  <h3 class="lesson-title" id="leccion-1-title">Detecta qué está frenando tus ventas</h3>
+                  <p class="lesson-objective">Objetivo: identifica las señales de un WhatsApp que aún no transmite profesionalidad.</p>
+                </header>
 
-          <section class="plan-detail-section" aria-labelledby="plan-para-quien">
-            <h3 id="plan-para-quien">¿Para quién es?</h3>
-            <ul class="plan-list">
-              <li>Revendedores online.</li>
-              <li>Vendedores informales.</li>
-              <li>Servicios a domicilio independientes.</li>
-              <li>Tiendas pequeñas y puestos callejeros.</li>
-              <li>Emprendedores que ya venden por WhatsApp y quieren verse profesionales.</li>
-            </ul>
-            <p><strong>No es para:</strong> negocios que ya tienen web, CRM o equipo de marketing.</p>
-          </section>
+                <section class="plan-detail-section" aria-labelledby="plan-problema">
+                  <h4 id="plan-problema">El problema</h4>
+                  <p>Vendes por WhatsApp, pero tu perfil se ve improvisado:</p>
+                  <ul class="plan-list">
+                    <li>Envías fotos sueltas porque no tienes catálogo.</li>
+                    <li>Respondes el mismo precio veinte veces al día.</li>
+                    <li>Mezclas tu WhatsApp personal con tus ventas.</li>
+                    <li>Llevas tus cuentas en un cuaderno y no sabes cuánto ganas realmente.</li>
+                    <li>Pierdes clientes porque dudan de tu negocio.</li>
+                  </ul>
+                  <p><strong>No es que vendas mal. Es que tu WhatsApp no está listo para vender.</strong></p>
+                </section>
 
-          <section class="plan-detail-section" aria-labelledby="plan-incluye">
-            <h3 id="plan-incluye">Qué incluye</h3>
-            <div class="plan-table-wrap">
-              <table>
-                <caption>Módulos y entregables</caption>
-                <thead>
-                  <tr><th scope="col">Módulo</th><th scope="col">Entregable</th></tr>
-                </thead>
-                <tbody>
-                  <tr><th scope="row">1. WhatsApp Business</th><td>Perfil profesional, mensaje de bienvenida, mensaje de ausencia, enlace wa.me</td></tr>
-                  <tr><th scope="row">2. Catálogo</th><td>Hasta 20 productos con foto, precio y descripción</td></tr>
-                  <tr><th scope="row">3. Respuestas rápidas</th><td>10 respuestas configuradas con atajos</td></tr>
-                  <tr><th scope="row">4. Etiquetas</th><td>6 etiquetas para organizar y seguir clientes</td></tr>
-                  <tr><th scope="row">5. Estados que venden</th><td>Calendario de 7 días con plantillas</td></tr>
-                  <tr><th scope="row">6. Reseñas</th><td>Guion para pedir reseñas y publicarlas</td></tr>
-                  <tr><th scope="row">7. Deunapp</th><td>1 mes gratis + catálogo + inventario + capacitación de 45 min</td></tr>
-                </tbody>
-              </table>
+                <section class="plan-detail-section" aria-labelledby="plan-para-quien">
+                  <h4 id="plan-para-quien">¿Para quién es?</h4>
+                  <ul class="plan-list">
+                    <li>Revendedores online.</li>
+                    <li>Vendedores informales.</li>
+                    <li>Servicios a domicilio independientes.</li>
+                    <li>Tiendas pequeñas y puestos callejeros.</li>
+                    <li>Emprendedores que ya venden por WhatsApp y quieren verse profesionales.</li>
+                  </ul>
+                  <p><strong>No es para:</strong> negocios que ya tienen web, CRM o equipo de marketing.</p>
+                </section>
+
+                <footer class="lesson-footer js-only" hidden>
+                  <button class="btn-gen lesson-complete" type="button" data-complete-lesson>Marcar como completada <span aria-hidden="true">→</span></button>
+                  <div class="lesson-step-buttons">
+                    <button class="lesson-step-button" type="button" data-lesson-prev disabled>← Anterior</button>
+                    <button class="lesson-step-button" type="button" data-lesson-next>Siguiente →</button>
+                  </div>
+                </footer>
+              </section>
+
+              <section class="lesson" id="leccion-2" data-lesson="1" aria-labelledby="leccion-2-title">
+                <header class="lesson-header">
+                  <p class="lesson-kicker mono">Lección 02 · Configuración</p>
+                  <h3 class="lesson-title" id="leccion-2-title">Conoce todo lo que recibe tu negocio</h3>
+                  <p class="lesson-objective">Objetivo: revisa los entregables antes de configurar tu WhatsApp.</p>
+                </header>
+
+                <section class="plan-detail-section" aria-labelledby="plan-solucion">
+                  <h4 id="plan-solucion">La solución</h4>
+                  <p>En <strong>5 días hábiles</strong> dejo tu WhatsApp Business configurado, profesional y listo para vender:</p>
+                  <ul class="plan-list">
+                    <li>Perfil de empresa con logo, descripción, horario y ubicación.</li>
+                    <li>Catálogo con hasta 20 productos organizados.</li>
+                    <li>10 respuestas rápidas para las preguntas de siempre.</li>
+                    <li>Sistema de etiquetas para seguir a cada cliente.</li>
+                    <li>Guía de 7 estados que venden.</li>
+                    <li>Sistema para pedir y publicar reseñas.</li>
+                    <li><strong>1 mes gratis de Deunapp</strong> para controlar ventas, inventario y ganancias desde el chat.</li>
+                  </ul>
+                </section>
+
+                <section class="plan-detail-section" aria-labelledby="plan-incluye">
+                  <h4 id="plan-incluye">Qué incluye</h4>
+                  <div class="plan-table-wrap">
+                    <table>
+                      <caption>Módulos y entregables</caption>
+                      <thead>
+                        <tr><th scope="col">Módulo</th><th scope="col">Entregable</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><th scope="row">1. WhatsApp Business</th><td>Perfil profesional, mensaje de bienvenida, mensaje de ausencia, enlace wa.me</td></tr>
+                        <tr><th scope="row">2. Catálogo</th><td>Hasta 20 productos con foto, precio y descripción</td></tr>
+                        <tr><th scope="row">3. Respuestas rápidas</th><td>10 respuestas configuradas con atajos</td></tr>
+                        <tr><th scope="row">4. Etiquetas</th><td>6 etiquetas para organizar y seguir clientes</td></tr>
+                        <tr><th scope="row">5. Estados que venden</th><td>Calendario de 7 días con plantillas</td></tr>
+                        <tr><th scope="row">6. Reseñas</th><td>Guion para pedir reseñas y publicarlas</td></tr>
+                        <tr><th scope="row">7. Deunapp</th><td>1 mes gratis + catálogo + inventario + capacitación de 45 min</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+
+                <footer class="lesson-footer js-only" hidden>
+                  <button class="btn-gen lesson-complete" type="button" data-complete-lesson>Marcar como completada <span aria-hidden="true">→</span></button>
+                  <div class="lesson-step-buttons">
+                    <button class="lesson-step-button" type="button" data-lesson-prev>← Anterior</button>
+                    <button class="lesson-step-button" type="button" data-lesson-next>Siguiente →</button>
+                  </div>
+                </footer>
+              </section>
+
+              <section class="lesson" id="leccion-3" data-lesson="2" aria-labelledby="leccion-3-title">
+                <header class="lesson-header">
+                  <p class="lesson-kicker mono">Lección 03 · Implementación</p>
+                  <h3 class="lesson-title" id="leccion-3-title">Sigue el proceso día a día</h3>
+                  <p class="lesson-objective">Objetivo: entiende qué sucede durante los 5 días de entrega y qué necesitas tú.</p>
+                </header>
+
+                <section class="plan-detail-section" aria-labelledby="plan-como-funciona">
+                  <h4 id="plan-como-funciona">Cómo funciona</h4>
+                  <ol class="plan-timeline">
+                    <li><strong>Día 1</strong> — Reunión de diagnóstico (30 min).</li>
+                    <li><strong>Día 1–2</strong> — Configuración de WhatsApp Business y perfil.</li>
+                    <li><strong>Día 2–3</strong> — Carga de catálogo (tú envías fotos y precios, yo cargo).</li>
+                    <li><strong>Día 3–4</strong> — Respuestas rápidas y guía de estados.</li>
+                    <li><strong>Día 4–5</strong> — Activación de Deunapp y capacitación.</li>
+                    <li><strong>Día 5</strong> — Sesión de cierre y entrega de guía.</li>
+                  </ol>
+                  <p><strong>Solo necesitas:</strong> 2 reuniones de 30 minutos y enviar fotos y precios de hasta 20 productos.</p>
+                </section>
+
+                <footer class="lesson-footer js-only" hidden>
+                  <button class="btn-gen lesson-complete" type="button" data-complete-lesson>Marcar como completada <span aria-hidden="true">→</span></button>
+                  <div class="lesson-step-buttons">
+                    <button class="lesson-step-button" type="button" data-lesson-prev>← Anterior</button>
+                    <button class="lesson-step-button" type="button" data-lesson-next>Siguiente →</button>
+                  </div>
+                </footer>
+              </section>
+
+              <section class="lesson" id="leccion-4" data-lesson="3" aria-labelledby="leccion-4-title">
+                <header class="lesson-header">
+                  <p class="lesson-kicker mono">Lección 04 · Resultados</p>
+                  <h3 class="lesson-title" id="leccion-4-title">Contrasta la inversión con el resultado</h3>
+                  <p class="lesson-objective">Objetivo: conoce el precio y los cambios que puedes esperar en 30 días.</p>
+                </header>
+
+                <section class="plan-detail-section" aria-labelledby="plan-precio">
+                  <h4 id="plan-precio">Precio</h4>
+                  <div class="plan-price-box">
+                    <p class="plan-detail-price">US$32 <span>(o su equivalente en bolívares) — pago único.</span></p>
+                    <p><strong>Incluye 1 mes gratis de Deunapp.</strong></p>
+                    <p>Cabe en lo que vendes en un día.</p>
+                    <p><strong>Formas de pago:</strong> Pago móvil · Zelle · Transferencia · Efectivo.</p>
+                  </div>
+                </section>
+
+                <section class="plan-detail-section" aria-labelledby="plan-resultados">
+                  <h4 id="plan-resultados">Lo que logras en 30 días</h4>
+                  <ul class="plan-list">
+                    <li>Responder en segundos lo que antes te tomaba minutos.</li>
+                    <li>Verte profesional y generar confianza.</li>
+                    <li>Tener tus productos organizados y a la mano.</li>
+                    <li>Saber cuánto vendes y cuánto ganas.</li>
+                    <li>Cerrar más ventas por WhatsApp.</li>
+                  </ul>
+                </section>
+
+                <footer class="lesson-footer js-only" hidden>
+                  <button class="btn-gen lesson-complete" type="button" data-complete-lesson>Marcar como completada <span aria-hidden="true">→</span></button>
+                  <div class="lesson-step-buttons">
+                    <button class="lesson-step-button" type="button" data-lesson-prev>← Anterior</button>
+                    <button class="lesson-step-button" type="button" data-lesson-next>Siguiente →</button>
+                  </div>
+                </footer>
+              </section>
+
+              <section class="lesson" id="leccion-5" data-lesson="4" aria-labelledby="leccion-5-title">
+                <header class="lesson-header">
+                  <p class="lesson-kicker mono">Lección 05 · Dudas y práctica</p>
+                  <h3 class="lesson-title" id="leccion-5-title">Resuelve tus dudas y comprueba lo aprendido</h3>
+                  <p class="lesson-objective">Objetivo: aclara las preguntas frecuentes y valida tus conocimientos antes de dar el siguiente paso.</p>
+                </header>
+
+                <section class="plan-detail-section" aria-labelledby="plan-faq-title">
+                  <h4 id="plan-faq-title">Preguntas frecuentes</h4>
+                  <div class="plan-faq">
+                    <details class="faq-item">
+                      <summary>¿Necesito una página web?</summary>
+                      <p>No. Este paquete funciona solo con WhatsApp. Si luego quieres web, tienes el siguiente nivel.</p>
+                    </details>
+                    <details class="faq-item">
+                      <summary>¿Y si ya sé usar WhatsApp?</summary>
+                      <p>Perfecto. No te enseño a usarlo: te lo dejo profesional. Tú sigues vendiendo igual, pero mejor.</p>
+                    </details>
+                    <details class="faq-item">
+                      <summary>¿Deunapp tiene costo después del mes gratis?</summary>
+                      <p>Sí, pero decides si continuar. El primer mes es gratis y con onboarding incluido.</p>
+                    </details>
+                    <details class="faq-item">
+                      <summary>¿Cuánto tiempo me toma?</summary>
+                      <p>Dos reuniones de 30 minutos y enviar fotos y precios. El resto lo hago yo.</p>
+                    </details>
+                    <details class="faq-item">
+                      <summary>¿Garantizas ventas?</summary>
+                      <p>No prometo magia. Garantizo un WhatsApp profesional, organizado y listo para vender. Las ventas dependen también de tu producto, precio y atención.</p>
+                    </details>
+                    <details class="faq-item">
+                      <summary>¿Puedo agregar más de 20 productos?</summary>
+                      <p>Sí, se cotiza aparte.</p>
+                    </details>
+                  </div>
+                </section>
+
+                <section class="knowledge-check js-only" data-quiz hidden aria-labelledby="quiz-title">
+                  <div class="lesson-header">
+                    <p class="lesson-kicker mono">Pon a prueba lo aprendido</p>
+                    <h4 class="lesson-title" id="quiz-title">Comprobación rápida</h4>
+                    <p class="lesson-objective">Responde las 3 preguntas para recibir retroalimentación inmediata.</p>
+                  </div>
+                  <form id="knowledge-check" novalidate aria-describedby="quiz-feedback">
+                    <fieldset class="quiz-question">
+                      <legend>1. ¿Cuánto tarda la entrega?</legend>
+                      <label><input type="radio" name="delivery" value="5" required /> 5 días hábiles</label>
+                      <label><input type="radio" name="delivery" value="3" /> 3 días hábiles</label>
+                      <label><input type="radio" name="delivery" value="10" /> 10 días hábiles</label>
+                      <p class="quiz-answer-feedback" data-quiz-feedback="delivery"></p>
+                    </fieldset>
+                    <fieldset class="quiz-question">
+                      <legend>2. ¿Qué incluye el pago?</legend>
+                      <label><input type="radio" name="include" value="deunapp" required /> 1 mes gratis de Deunapp</label>
+                      <label><input type="radio" name="include" value="web" /> Una página web</label>
+                      <label><input type="radio" name="include" value="none" /> Ningún beneficio adicional</label>
+                      <p class="quiz-answer-feedback" data-quiz-feedback="include"></p>
+                    </fieldset>
+                    <fieldset class="quiz-question">
+                      <legend>3. ¿Necesitas una web para este plan?</legend>
+                      <label><input type="radio" name="web" value="no" required /> No, funciona solo con WhatsApp</label>
+                      <label><input type="radio" name="web" value="yes" /> Sí, es obligatorio</label>
+                      <label><input type="radio" name="web" value="optional" /> Solo si tienes más de 20 productos</label>
+                      <p class="quiz-answer-feedback" data-quiz-feedback="web"></p>
+                    </fieldset>
+                    <div class="quiz-actions">
+                      <button class="btn-gen" type="submit">Comprobar respuestas</button>
+                      <button class="lesson-step-button" type="reset">Limpiar respuestas</button>
+                    </div>
+                    <p class="quiz-feedback" id="quiz-feedback" role="status" aria-live="polite"></p>
+                  </form>
+                </section>
+
+                <section class="plan-detail-section" aria-labelledby="plan-contacto-title">
+                  <h4 id="plan-contacto-title">¿Listo para profesionalizar tu WhatsApp?</h4>
+                  <p>Escríbeme y te reservo el cupo de esta semana.</p>
+                  <div class="plan-contact">
+                    <p><strong>WhatsApp:</strong> [tu número]</p>
+                    <p><strong>Correo:</strong> [tu correo]</p>
+                    <p><strong>Instagram:</strong> [tu usuario]</p>
+                  </div>
+                  <p class="plan-detail-footer-note"><em>Paquete Emprendedor WhatsApp · Producto de entrada del portafolio · Entrega en 5 días hábiles</em></p>
+                </section>
+
+                <footer class="lesson-footer js-only" hidden>
+                  <button class="btn-gen lesson-complete" type="button" data-complete-lesson>Completar recorrido <span aria-hidden="true">→</span></button>
+                  <div class="lesson-step-buttons">
+                    <button class="lesson-step-button" type="button" data-lesson-prev>← Anterior</button>
+                    <button class="lesson-step-button" type="button" data-lesson-next disabled>Siguiente →</button>
+                  </div>
+                </footer>
+              </section>
             </div>
-          </section>
-
-          <section class="plan-detail-section" aria-labelledby="plan-como-funciona">
-            <h3 id="plan-como-funciona">Cómo funciona</h3>
-            <ol class="plan-timeline">
-              <li><strong>Día 1</strong> — Reunión de diagnóstico (30 min).</li>
-              <li><strong>Día 1–2</strong> — Configuración de WhatsApp Business y perfil.</li>
-              <li><strong>Día 2–3</strong> — Carga de catálogo (tú envías fotos y precios, yo cargo).</li>
-              <li><strong>Día 3–4</strong> — Respuestas rápidas y guía de estados.</li>
-              <li><strong>Día 4–5</strong> — Activación de Deunapp y capacitación.</li>
-              <li><strong>Día 5</strong> — Sesión de cierre y entrega de guía.</li>
-            </ol>
-            <p><strong>Solo necesitas:</strong> 2 reuniones de 30 minutos y enviar fotos y precios de hasta 20 productos.</p>
-          </section>
-
-          <section class="plan-detail-section" aria-labelledby="plan-precio">
-            <h3 id="plan-precio">Precio</h3>
-            <div class="plan-price-box">
-              <p class="plan-detail-price">US$32 <span>(o su equivalente en bolívares) — pago único.</span></p>
-              <p><strong>Incluye 1 mes gratis de Deunapp.</strong></p>
-              <p>Cabe en lo que vendes en un día.</p>
-              <p><strong>Formas de pago:</strong> Pago móvil · Zelle · Transferencia · Efectivo.</p>
-            </div>
-          </section>
-
-          <section class="plan-detail-section" aria-labelledby="plan-resultados">
-            <h3 id="plan-resultados">Lo que logras en 30 días</h3>
-            <ul class="plan-list">
-              <li>Responder en segundos lo que antes te tomaba minutos.</li>
-              <li>Verte profesional y generar confianza.</li>
-              <li>Tener tus productos organizados y a la mano.</li>
-              <li>Saber cuánto vendes y cuánto ganas.</li>
-              <li>Cerrar más ventas por WhatsApp.</li>
-            </ul>
-          </section>
-
-          <section class="plan-detail-section" aria-labelledby="plan-faq-title">
-            <h3 id="plan-faq-title">Preguntas frecuentes</h3>
-            <div class="plan-faq">
-              <details class="faq-item">
-                <summary>¿Necesito una página web?</summary>
-                <p>No. Este paquete funciona solo con WhatsApp. Si luego quieres web, tienes el siguiente nivel.</p>
-              </details>
-              <details class="faq-item">
-                <summary>¿Y si ya sé usar WhatsApp?</summary>
-                <p>Perfecto. No te enseño a usarlo: te lo dejo profesional. Tú sigues vendiendo igual, pero mejor.</p>
-              </details>
-              <details class="faq-item">
-                <summary>¿Deunapp tiene costo después del mes gratis?</summary>
-                <p>Sí, pero decides si continuar. El primer mes es gratis y con onboarding incluido.</p>
-              </details>
-              <details class="faq-item">
-                <summary>¿Cuánto tiempo me toma?</summary>
-                <p>Dos reuniones de 30 minutos y enviar fotos y precios. El resto lo hago yo.</p>
-              </details>
-              <details class="faq-item">
-                <summary>¿Garantizas ventas?</summary>
-                <p>No prometo magia. Garantizo un WhatsApp profesional, organizado y listo para vender. Las ventas dependen también de tu producto, precio y atención.</p>
-              </details>
-              <details class="faq-item">
-                <summary>¿Puedo agregar más de 20 productos?</summary>
-                <p>Sí, se cotiza aparte.</p>
-              </details>
-            </div>
-          </section>
-
-          <section class="plan-detail-section" aria-labelledby="plan-contacto-title">
-            <h3 id="plan-contacto-title">¿Listo para profesionalizar tu WhatsApp?</h3>
-            <p>Escríbeme y te reservo el cupo de esta semana.</p>
-            <div class="plan-contact">
-              <p><strong>WhatsApp:</strong> [tu número]</p>
-              <p><strong>Correo:</strong> [tu correo]</p>
-              <p><strong>Instagram:</strong> [tu usuario]</p>
-            </div>
-            <p class="plan-detail-footer-note"><em>Paquete Emprendedor WhatsApp · Producto de entrada del portafolio · Entrega en 5 días hábiles</em></p>
-          </section>
+          </div>
         </article>
       </div>
     </section>
@@ -207,5 +351,6 @@
   </footer>
 
   <script src="./assets/main.js"></script>
+  <script src="./assets/course.js"></script>
 </body>
 </html>
