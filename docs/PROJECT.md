@@ -39,6 +39,7 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 - Añadidas ilustraciones SVG propias a las tarjetas, las lecciones y el quiz, con textos alternativos y estilos responsivos.
 - Sustituida la tarjeta Plan Web por Negocio en Red 360 y creada `lobby/negocio-en-red-360.html` con las 16 secciones completas, seis lecciones didácticas, niveles, precios, KPIs, guion de venta y quiz reutilizable.
 - Añadida una sección compacta de pedido antes del recorrido didáctico en ambas páginas, con resumen, precio y CTAs de solicitud y detalle; los recorridos permanecen intactos.
+- Reescritos los recorridos didácticos en lenguaje sencillo y orientado al cliente, retirando contenido interno de venta y operación y explicando términos como SEO y Deunapp.
 
 ### 2026-12-19 — Documentación y registro de skills
 
