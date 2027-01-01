@@ -182,8 +182,7 @@
   window.addEventListener('resize', fitIframes)
 
   // ------------------------------------------------------------------
-  // Nav activo (header + dot-nav): la sección visible marca su enlace.
-  // IntersectionObserver para que funcione también con reduced-motion.
+  // Nav activo (header + dot-nav): la sección en el punto de lectura marca su enlace.
   // ------------------------------------------------------------------
   const navLinks = new Map(
     [...document.querySelectorAll('.site-nav a[href^="#"]')]
@@ -193,7 +192,8 @@
     [...document.querySelectorAll('.dot-nav a[href^="#"]')]
       .map((a) => [a.getAttribute('href').slice(1), a])
   )
-  if ((navLinks.size || dotLinks.size) && 'IntersectionObserver' in window) {
+  const sections = [...document.querySelectorAll('main > section[id]')]
+  if ((navLinks.size || dotLinks.size) && sections.length) {
     const setCurrent = (id) => {
       navLinks.forEach((link, key) => {
         if (key === id) link.setAttribute('aria-current', 'true')
@@ -204,20 +204,30 @@
         else link.removeAttribute('aria-current')
       })
     }
-    const spy = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) setCurrent(entry.target.id)
-        })
-      },
-      { rootMargin: '-40% 0px -55% 0px' }
-    )
-    const watch = (map) => map.forEach((_link, id) => {
-      const section = document.getElementById(id)
-      if (section) spy.observe(section)
-    })
-    watch(navLinks)
-    watch(dotLinks)
+    const updateCurrent = () => {
+      const readingLine = window.innerHeight * 0.4
+      let current = sections[0]
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= readingLine) current = section
+      })
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = sections[sections.length - 1]
+      }
+      setCurrent(current.id)
+    }
+    let scrollTicking = false
+    const requestUpdate = () => {
+      if (scrollTicking) return
+      scrollTicking = true
+      window.requestAnimationFrame(() => {
+        updateCurrent()
+        scrollTicking = false
+      })
+    }
+    window.addEventListener('scroll', requestUpdate, { passive: true })
+    window.addEventListener('resize', requestUpdate)
+    window.addEventListener('load', requestUpdate)
+    updateCurrent()
   }
 
   // ------------------------------------------------------------------
@@ -470,7 +480,7 @@
   // scrollear dentro hasta su borde antes de saltar. Desactivado con
   // reduced-motion.
   // ------------------------------------------------------------------
-  if (!reduced) {
+  if (!reduced && reelTrack) {
     const sections = [...document.querySelectorAll('main > section')]
     let reelLock = false
     const vh = () => window.innerHeight

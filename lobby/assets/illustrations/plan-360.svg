@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Negocio en Red 360 con web, Maps, WhatsApp y SEO</title>
+  <rect width="640" height="360" fill="#0D0D0D"/>
+  <path d="M32 56V32h24M584 32h24v24M32 304v24h24M584 328h24v-24" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="85" y="65" width="360" height="230" rx="8" fill="#141414" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M85 105h360" stroke="#6E7582" stroke-width="2"/>
+  <circle cx="115" cy="85" r="5" fill="#00D2C4"/>
+  <circle cx="135" cy="85" r="5" fill="#6E7582"/>
+  <rect x="115" y="135" width="130" height="55" fill="none" stroke="#00D2C4" stroke-width="2"/>
+  <path d="M135 155h75M135 172h50" stroke="#8A919E" stroke-width="3" stroke-linecap="round"/>
+  <rect x="115" y="215" width="130" height="55" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <path d="M270 140h135M270 170h100M270 200h135M270 230h80" stroke="#8A919E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M505 65c-38 0-68 29-68 66 0 50 68 105 68 105s68-55 68-105c0-37-30-66-68-66z" fill="#141414" stroke="#00D2C4" stroke-width="4"/>
+  <circle cx="505" cy="130" r="23" fill="none" stroke="#00D2C4" stroke-width="4"/>
+  <path d="M505 113v34M488 130h34" stroke="#00D2C4" stroke-width="3" stroke-linecap="round"/>
+  <rect x="480" y="245" width="100" height="60" rx="10" fill="#00D2C4"/>
+  <path d="M500 265h60M500 282h40" stroke="#0D0D0D" stroke-width="4" stroke-linecap="round"/>
+</svg>

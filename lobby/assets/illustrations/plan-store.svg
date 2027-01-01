@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Tienda local en preparación</title>
+  <rect width="640" height="360" fill="#0D0D0D"/>
+  <path d="M32 56V32h24M584 32h24v24M32 304v24h24M584 328h24v-24" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <path d="M130 120h380v170H130z" fill="#141414" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M110 120 150 65h340l40 55z" fill="#141414" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M150 65h340l-20 55H170z" fill="none" stroke="#00D2C4" stroke-width="3"/>
+  <path d="M200 65v55M260 65v55M320 65v55M380 65v55M440 65v55" stroke="#6E7582" stroke-width="2"/>
+  <rect x="165" y="200" width="85" height="60" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="390" y="200" width="85" height="60" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="280" y="195" width="80" height="95" fill="none" stroke="#00D2C4" stroke-width="3"/>
+  <circle cx="345" cy="245" r="4" fill="#00D2C4"/>
+  <path d="M455 230h70v65h-70zM465 230v-15a25 25 0 0 1 50 0v15" fill="none" stroke="#00D2C4" stroke-width="3"/>
+  <path d="M170 180h300" stroke="#6E7582" stroke-width="2" stroke-dasharray="8 8"/>
+</svg>
