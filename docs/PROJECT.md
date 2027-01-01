@@ -29,6 +29,11 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 
 ## Registro de cambios
 
+### 2027-01-01 — Nueva sección de equipo
+
+- Convertida la sección de fundador en `#equipo`, con Yeison Arms como CO-Fundador / Dev y Javier Torrealba como CO-Fundador / Marketing.
+- Incorporada la foto de Javier Torrealba y actualizada la navegación del lobby y de las páginas de planes.
+
 ### 2027-01-01 — Retirada de referencias a Deunapp del lobby
 
 - Eliminadas las menciones a Deunapp del lobby, incluidas las páginas de planes, metadatos, textos, FAQs y quiz.
