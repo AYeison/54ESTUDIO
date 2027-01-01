@@ -29,6 +29,13 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 
 ## Registro de cambios
 
+### 2027-01-01 — Planes de servicio en el lobby
+
+- Añadida la sección `#planes` con tres tarjetas: Emprendedor WhatsApp disponible y dos planes marcados como próximos.
+- Creada `lobby/planes.html` con el contenido completo del plan, tabla de módulos, proceso, precio, resultados, FAQs y contacto.
+- Añadidos estilos responsivos y accesibles en `lobby/assets/planes.css`; ajustado el scroll del lobby para reutilizar `main.js` en la página de planes.
+- Actualizada la guía de despliegue para incluir `planes.html` en futuras publicaciones de `gh-pages`.
+
 ### 2026-12-19 — Documentación y registro de skills
 
 - Añadida la guía `AGENTS.md` para agentes.

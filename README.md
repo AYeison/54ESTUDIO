@@ -24,7 +24,7 @@ La demo 3D vive en
 ## Estructura del repositorio (rama `main`)
 
 ```
-lobby/                      → fuente del lobby (index.html + assets/ + demos/)
+lobby/                      → fuente del lobby (index.html + planes.html + assets/ + demos/)
 lobby/assets/brand/         → logos e isotipos LiV (PNG, con fallback SVG inline)
 atelier-noir/               → código fuente de la demo ATELIER NOIR (React + Vite)
 ```
@@ -33,6 +33,7 @@ Rama `gh-pages` → el sitio estático que sirve GitHub Pages:
 
 ```
 index.html                  → lobby
+planes.html                 → planes de servicio
 assets/                     → estilos, motion (GSAP por CDN) y marca
 demos/atelier-noir/         → build de la demo 3D (dist commitido)
 demos/mono/, demos/casa-luz → portadas estáticas
@@ -56,7 +57,7 @@ cd atelier-noir && npm install && npm run build && cd ..
 # 3. Refrescar gh-pages: lobby + demos estáticas + build de atelier-noir
 git checkout -B gh-pages origin/gh-pages
 git rm -rf --quiet .
-cp -r lobby/index.html lobby/assets .
+cp -r lobby/index.html lobby/planes.html lobby/assets .
 mkdir -p demos
 cp -r lobby/demos/mono lobby/demos/casa-luz demos/
 cp -r atelier-noir/dist demos/atelier-noir
