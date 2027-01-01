@@ -55,6 +55,7 @@
         <p>Avanza a tu ritmo, marca cada lección como completada y pon a prueba lo aprendido al final.</p>
         <a class="btn-gen" href="#leccion-1" data-start-course>Iniciar recorrido <span aria-hidden="true">→</span></a>
       </div>
+      <a class="section-cta plans-back" href="./negocio-en-red-360.html">Ver Negocio en Red 360 <span aria-hidden="true">→</span></a>
       <a class="section-cta plans-back" href="./index.html#planes"><span aria-hidden="true">←</span> Volver al lobby</a>
     </section>
 
@@ -313,21 +314,21 @@
                     <img src="./assets/illustrations/quiz-check.svg" alt="Quiz de comprobación con respuestas correctas" width="640" height="360" loading="lazy" />
                   </div>
                   <form id="knowledge-check" novalidate aria-describedby="quiz-feedback">
-                    <fieldset class="quiz-question">
+                    <fieldset class="quiz-question" data-correct="5" data-explanation="La entrega está definida en 5 días hábiles.">
                       <legend>1. ¿Cuánto tarda la entrega?</legend>
                       <label><input type="radio" name="delivery" value="5" required /> 5 días hábiles</label>
                       <label><input type="radio" name="delivery" value="3" /> 3 días hábiles</label>
                       <label><input type="radio" name="delivery" value="10" /> 10 días hábiles</label>
                       <p class="quiz-answer-feedback" data-quiz-feedback="delivery"></p>
                     </fieldset>
-                    <fieldset class="quiz-question">
+                    <fieldset class="quiz-question" data-correct="deunapp" data-explanation="El pago único incluye 1 mes gratis de Deunapp.">
                       <legend>2. ¿Qué incluye el pago?</legend>
                       <label><input type="radio" name="include" value="deunapp" required /> 1 mes gratis de Deunapp</label>
                       <label><input type="radio" name="include" value="web" /> Una página web</label>
                       <label><input type="radio" name="include" value="none" /> Ningún beneficio adicional</label>
                       <p class="quiz-answer-feedback" data-quiz-feedback="include"></p>
                     </fieldset>
-                    <fieldset class="quiz-question">
+                    <fieldset class="quiz-question" data-correct="no" data-explanation="Este paquete funciona solo con WhatsApp; no requiere una web.">
                       <legend>3. ¿Necesitas una web para este plan?</legend>
                       <label><input type="radio" name="web" value="no" required /> No, funciona solo con WhatsApp</label>
                       <label><input type="radio" name="web" value="yes" /> Sí, es obligatorio</label>

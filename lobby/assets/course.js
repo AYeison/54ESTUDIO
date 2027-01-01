@@ -88,11 +88,11 @@
   const form = document.getElementById('knowledge-check')
   if (form) {
     const summary = form.querySelector('#quiz-feedback')
-    const questions = [
-      { name: 'delivery', correct: '5', explanation: 'La entrega está definida en 5 días hábiles.' },
-      { name: 'include', correct: 'deunapp', explanation: 'El pago único incluye 1 mes gratis de Deunapp.' },
-      { name: 'web', correct: 'no', explanation: 'Este paquete funciona solo con WhatsApp; no requiere una web.' }
-    ]
+    const questions = [...form.querySelectorAll('.quiz-question')].map((fieldset) => ({
+      name: fieldset.querySelector('input').name,
+      correct: fieldset.dataset.correct,
+      explanation: fieldset.dataset.explanation
+    }))
 
     form.addEventListener('submit', (event) => {
       event.preventDefault()
@@ -126,7 +126,7 @@
       }
 
       if (score === questions.length) {
-        summary.textContent = '¡Excelente! Acertaste las 3 respuestas. Ya puedes avanzar con seguridad.'
+        summary.textContent = `¡Excelente! Acertaste las ${questions.length} respuestas. Ya puedes avanzar con seguridad.`
         summary.classList.add('is-correct')
       } else {
         summary.textContent = `Has acertado ${score} de ${questions.length}. Revisa las respuestas señaladas y vuelve a intentarlo.`
