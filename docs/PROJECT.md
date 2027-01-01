@@ -29,10 +29,11 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 
 ## Registro de cambios
 
-### 2027-01-01 — Restauración de la sección de trabajos
+### 2027-01-01 — Restauración de las secciones de trabajos y herramientas
 
 - Restaurada la sección `#demos` como “Nuestros trabajos”, con el portfolio y ATELIER NOIR y sus enlaces originales.
 - Restaurados los datos del carrusel y la navegación asociada; el resto del lobby y `#planes` se conservan.
+- Restaurada también la sección `#tecnologias` con su marquee original de tecnologías y el CTA «Cómo trabajamos».
 
 ### 2027-01-01 — Lobby orientado a servicios digitales
 
