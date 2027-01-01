@@ -29,6 +29,14 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 
 ## Registro de cambios
 
+### 2027-01-01 — Lobby orientado a servicios digitales
+
+- Actualizados hero, servicios, herramientas, carrusel, proceso, beneficios, fundador, FAQs, contacto y footer para destacar WhatsApp Business, Google Maps, web, SEO y Deunapp.
+- Actualizado el carrusel para mostrar Emprendedor WhatsApp y Negocio en Red 360, con enlaces a sus secciones `#pedido`.
+- Retirados los placeholders de clientes y testimonios, y actualizados los enlaces del repositorio a `AYeison/54ESTUDIO`.
+- Ajustados estilos responsivos de tarjetas, imágenes, navegación de lecciones y CTAs en pantallas pequeñas.
+- Sección `#planes` preservada sin cambios.
+
 ### 2027-01-01 — Planes de servicio en el lobby
 
 - Añadida la sección `#planes` con tres tarjetas: Emprendedor WhatsApp disponible y dos planes marcados como próximos.

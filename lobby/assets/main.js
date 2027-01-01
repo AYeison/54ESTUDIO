@@ -242,20 +242,20 @@
 
     const SLIDES = [
       {
-        name: 'Nuestros trabajos',
-        desc: 'Cuatro sitios completos recreados desde capturas reales: e-commerce de tecnología, portafolio de artista, salón de belleza y dulcería venezolana. Cada uno se recorre en vivo dentro de mockups de dispositivo.',
-        meta: '4 SITIOS · MULTI-PÁGINA · MOCKUPS DESKTOP/TABLET/MÓVIL',
-        cta: 'Abrir la escena',
-        link: './portfolio/',
-        hint: 'la escena completa del portfolio',
+        name: 'Emprendedor WhatsApp',
+        desc: 'WhatsApp Business profesional y listo para vender en 5 días: catálogo, respuestas rápidas, etiquetas, estados y Deunapp.',
+        meta: 'WHATSAPP BUSINESS · 5 DÍAS · DEUNAPP',
+        cta: 'Ver resumen y pedir',
+        link: './planes.html#pedido',
+        hint: 'WhatsApp Business listo en 5 días',
       },
       {
-        name: 'ATELIER NOIR',
-        desc: 'Pieza de moda editorial en 3D: una prenda escultórica flotando en luz de estudio, scroll narrativo que la revela y configurador de variantes en vivo.',
-        meta: 'THREE.JS · GSAP · SCROLL-DRIVEN',
-        cta: 'Explorar la demo',
-        link: './demos/atelier-noir/',
-        hint: 'moda editorial en 3D',
+        name: 'Negocio en Red 360',
+        desc: 'WhatsApp, Google Maps, página web, SEO y Deunapp por fases. Elige Nivel 1, 2 o 3 y sube cuando quieras.',
+        meta: 'WEB · MAPS · SEO · DEUNAPP',
+        cta: 'Ver resumen y pedir',
+        link: './negocio-en-red-360.html#pedido',
+        hint: 'Tu presencia digital por fases',
       },
     ]
 
@@ -271,7 +271,11 @@
       if (offset < -length / 2) offset += length
       return offset
     }
-    const versionedSrc = (src) => `${src}${src.includes('?') ? '&' : '?'}v=${++frameVersion}`
+    const versionedSrc = (src) => {
+      const [path, fragment] = src.split('#')
+      const versioned = `${path}${path.includes('?') ? '&' : '?'}v=${++frameVersion}`
+      return fragment ? `${versioned}#${fragment}` : versioned
+    }
 
     items.forEach((el) => {
       const frame = el.querySelector('iframe')

@@ -391,6 +391,11 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .course-nav-list a,
+  .course-intro .btn-gen {
+    width: 100%;
+  }
+
   .lesson-footer {
     align-items: stretch;
     flex-direction: column;
@@ -435,8 +440,29 @@
     flex-direction: column;
   }
 
-  .lesson-step-button,
-  .quiz-actions .btn-gen {
+  .course-nav-list,
+  .course-nav-list a,
+  .lesson-footer,
+  .lesson-step-buttons,
+  .quiz-actions,
+  .course-intro .btn-gen,
+  .lesson-visual,
+  .lesson-visual img {
     width: 100%;
+  }
+
+  .lesson-step-button,
+  .quiz-actions .btn-gen,
+  .course-intro .btn-gen {
+    width: 100%;
+  }
+
+  .course-intro .btn-gen,
+  .quiz-actions .btn-gen {
+    justify-content: center;
+  }
+
+  .lesson-step-button {
+    text-align: center;
   }
 }

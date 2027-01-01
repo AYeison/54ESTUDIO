@@ -491,6 +491,23 @@
     min-height: 0;
   }
 
+  .plan-card,
+  .plan-card-image,
+  .plan-card-footer .section-cta,
+  .order-panel .btn-gen {
+    width: 100%;
+  }
+
+  .plan-card-image {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .plan-detail-card img {
+    max-width: 100%;
+    height: auto;
+  }
+
   .plan-card-footer {
     align-items: flex-start;
     flex-direction: column;
@@ -532,7 +549,7 @@
   }
 
   .plan-card-image {
-    height: 160px;
+    height: auto;
   }
 
   .plan-detail-card {
