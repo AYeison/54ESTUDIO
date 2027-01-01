@@ -246,7 +246,7 @@
         desc: 'Cuatro sitios completos recreados desde capturas reales: e-commerce de tecnología, portafolio de artista, salón de belleza y dulcería venezolana. Cada uno se recorre en vivo dentro de mockups de dispositivo.',
         meta: '4 SITIOS · MULTI-PÁGINA · MOCKUPS DESKTOP/TABLET/MÓVIL',
         cta: 'Abrir la escena',
-        link: './portfolio/',
+        link: '../portfolio/',
         hint: 'la escena completa del portfolio',
       },
       {
