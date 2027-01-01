@@ -29,6 +29,11 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 
 ## Registro de cambios
 
+### 2027-01-01 — Restauración de la sección de trabajos
+
+- Restaurada la sección `#demos` como “Nuestros trabajos”, con el portfolio y ATELIER NOIR y sus enlaces originales.
+- Restaurados los datos del carrusel y la navegación asociada; el resto del lobby y `#planes` se conservan.
+
 ### 2027-01-01 — Lobby orientado a servicios digitales
 
 - Actualizados hero, servicios, herramientas, carrusel, proceso, beneficios, fundador, FAQs, contacto y footer para destacar WhatsApp Business, Google Maps, web, SEO y Deunapp.
