@@ -29,6 +29,11 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 
 ## Registro de cambios
 
+### 2027-01-01 — Retirada de referencias a Deunapp del lobby
+
+- Eliminadas las menciones a Deunapp del lobby, incluidas las páginas de planes, metadatos, textos, FAQs y quiz.
+- Actualizadas las tarjetas de `#planes` para retirar esas menciones; el resto del contenido se conservó.
+
 ### 2027-01-01 — Restauración de las secciones de trabajos y herramientas
 
 - Restaurada la sección `#demos` como “Nuestros trabajos”, con el portfolio y ATELIER NOIR y sus enlaces originales.
