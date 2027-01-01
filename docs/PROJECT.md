@@ -29,6 +29,11 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 
 ## Registro de cambios
 
+### 2027-01-01 — Biografía y redes de Javier Torrealba
+
+- Añadida la descripción comercial y de marketing digital de Javier Torrealba a la sección `#equipo`.
+- Incorporado su enlace de Instagram.
+
 ### 2027-01-01 — Sincronización del marcador vertical
 
 - Actualizada la navegación lateral con todas las secciones del lobby en orden de documento y etiquetas accesibles.
