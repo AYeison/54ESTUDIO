@@ -35,6 +35,7 @@ Completar la auditoría visual responsive y WCAG de `portfolio/`, y las comproba
 - Creada `lobby/planes.html` con el contenido completo del plan, tabla de módulos, proceso, precio, resultados, FAQs y contacto.
 - Añadidos estilos responsivos y accesibles en `lobby/assets/planes.css`; ajustado el scroll del lobby para reutilizar `main.js` en la página de planes.
 - Actualizada la guía de despliegue para incluir `planes.html` en futuras publicaciones de `gh-pages`.
+- Convertida la página del plan en un recorrido didáctico de 5 lecciones con progreso, navegación paso a paso y quiz con retroalimentación accesible; se preservó el contenido original y el fallback sin JavaScript.
 
 ### 2026-12-19 — Documentación y registro de skills
 

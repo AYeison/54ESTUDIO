@@ -33,7 +33,7 @@ Rama `gh-pages` → el sitio estático que sirve GitHub Pages:
 
 ```
 index.html                  → lobby
-planes.html                 → planes de servicio
+planes.html                 → recorrido didáctico de planes de servicio
 assets/                     → estilos, motion (GSAP por CDN) y marca
 demos/atelier-noir/         → build de la demo 3D (dist commitido)
 demos/mono/, demos/casa-luz → portadas estáticas
