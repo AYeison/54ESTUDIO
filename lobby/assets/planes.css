@@ -116,6 +116,94 @@
   white-space: nowrap;
 }
 
+.order-panel {
+  padding: 28px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.order-panel-kicker {
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.order-panel h3 {
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.order-panel-summary {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.order-panel-list {
+  list-style: none;
+  margin: 18px 0;
+}
+
+.order-panel-list li {
+  position: relative;
+  padding: 8px 0 8px 20px;
+  border-top: 1px solid var(--line-soft);
+  color: var(--meta);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.order-panel-list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.order-panel-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.order-panel-price {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.order-panel-price small {
+  display: block;
+  margin-top: 8px;
+  color: var(--meta);
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 300;
+}
+
+.order-panel .btn-gen {
+  background: transparent;
+  cursor: pointer;
+}
+
+.order-panel-detail {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--accent);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.order-panel-detail:hover {
+  color: var(--text);
+}
+
 .plans-hero {
   padding-bottom: 6vh;
   text-align: center;
@@ -426,6 +514,19 @@
 }
 
 @media (max-width: 520px) {
+  .order-panel {
+    padding: 20px;
+  }
+
+  .order-panel-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .order-panel .btn-gen {
+    width: 100%;
+  }
+
   .plan-card {
     padding: 24px 20px;
   }
