@@ -171,6 +171,53 @@
   margin-bottom: 18px;
 }
 
+.plan-detail-section h5 {
+  margin: 24px 0 12px;
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.plan-detail-section blockquote {
+  margin: 18px 0;
+  padding: 16px 20px;
+  border-left: 2px solid var(--accent);
+  background: var(--surface-2);
+}
+
+.plan-detail-section blockquote p {
+  color: var(--text);
+}
+
+.plan-numbered-list {
+  margin-top: 18px;
+  padding-left: 24px;
+  color: var(--meta);
+}
+
+.plan-numbered-list li {
+  padding: 6px 0;
+  line-height: 1.65;
+}
+
+.plan-numbered-list li::marker {
+  color: var(--accent);
+}
+
+.visually-hidden,
+.plan-table-wrap caption.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .lesson .plan-detail-section:last-of-type {
   padding-bottom: 0;
   border-bottom: 0;

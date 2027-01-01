@@ -377,6 +377,10 @@
   .plan-card-available {
     grid-column: 1 / -1;
   }
+
+  .plan-card-progressive {
+    grid-column: auto;
+  }
 }
 
 @media (max-width: 720px) {
