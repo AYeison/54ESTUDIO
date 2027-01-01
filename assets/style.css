@@ -265,7 +265,7 @@ main { position: relative; z-index: 1; }
    Contenedor de sección
    ------------------------------------------------------------------ */
 
-.studio, .tech, .process, .demos, .brands, .reviews, .founder, .faq, .contact {
+.studio, .tech, .process, .demos, .brands, .reviews, .team, .faq, .contact {
   padding: 16vh 40px 10vh;
   max-width: 1240px;
   margin: 0 auto;
@@ -1003,6 +1003,11 @@ main { position: relative; z-index: 1; }
    Fundador
    ------------------------------------------------------------------ */
 
+.team-grid {
+  display: grid;
+  gap: 20px;
+}
+
 .founder-card {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr);
@@ -1207,7 +1212,7 @@ main { position: relative; z-index: 1; }
   .brand-name { font-size: 13px; }
   .site-nav { gap: 14px; font-size: 12px; }
   .site-nav a.nav-cta { padding: 6px 10px; }
-  .studio, .tech, .process, .demos, .brands, .reviews, .founder, .faq, .contact { padding-left: 20px; padding-right: 20px; }
+  .studio, .tech, .process, .demos, .brands, .reviews, .team, .faq, .contact { padding-left: 20px; padding-right: 20px; }
   .hero-cue { left: 20px; }
   .c-tl, .c-tr { top: 76px; }
   .c-tl, .c-bl { left: 20px; }
