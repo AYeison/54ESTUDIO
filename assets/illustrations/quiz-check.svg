@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Quiz de comprobación con respuestas correctas</title>
+  <rect width="640" height="360" fill="#0D0D0D"/>
+  <path d="M32 56V32h24M584 32h24v24M32 304v24h24M584 328h24v-24" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="145" y="70" width="350" height="220" rx="12" fill="#141414" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M195 125h150M195 175h150M195 225h150" stroke="#8A919E" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="195" cy="125" r="24" fill="none" stroke="#00D2C4" stroke-width="3"/>
+  <circle cx="195" cy="175" r="24" fill="none" stroke="#00D2C4" stroke-width="3"/>
+  <circle cx="195" cy="225" r="24" fill="none" stroke="#00D2C4" stroke-width="3"/>
+  <path d="M190 115h10M195 110v15M190 165h10M195 160v15M190 215h10M195 210v15" stroke="#00D2C4" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="425" cy="125" r="24" fill="#00D2C4"/>
+  <path d="m413 125 9 9 18-21" fill="none" stroke="#0D0D0D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="425" cy="175" r="24" fill="#00D2C4"/>
+  <path d="m413 175 9 9 18-21" fill="none" stroke="#0D0D0D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="425" cy="225" r="24" fill="#00D2C4"/>
+  <path d="m413 225 9 9 18-21" fill="none" stroke="#0D0D0D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 300h420" stroke="#6E7582" stroke-width="2" stroke-dasharray="8 8"/>
+</svg>

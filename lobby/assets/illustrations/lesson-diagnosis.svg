@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Diagnóstico de un WhatsApp poco profesional</title>
+  <rect width="640" height="360" fill="#0D0D0D"/>
+  <path d="M32 56V32h24M584 32h24v24M32 304v24h24M584 328h24v-24" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <circle cx="275" cy="145" r="78" fill="#141414" stroke="#00D2C4" stroke-width="7"/>
+  <path d="m330 200 85 85" stroke="#00D2C4" stroke-width="12" stroke-linecap="round"/>
+  <rect x="220" y="105" width="110" height="48" rx="7" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M235 125h65M235 140h45" stroke="#8A919E" stroke-width="3" stroke-linecap="round"/>
+  <rect x="245" y="165" width="85" height="38" rx="7" fill="none" stroke="#6E7582" stroke-width="3"/>
+  <path d="M425 95h105M425 125h80M425 155h105M425 185h65" stroke="#8A919E" stroke-width="4" stroke-linecap="round"/>
+  <path d="m455 225 18-32 18 32z" fill="none" stroke="#00D2C4" stroke-width="3"/>
+  <path d="M473 213v8" stroke="#00D2C4" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="473" cy="229" r="2" fill="#00D2C4"/>
+</svg>

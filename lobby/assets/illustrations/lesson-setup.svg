@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Configuración de WhatsApp Business</title>
+  <rect width="640" height="360" fill="#0D0D0D"/>
+  <path d="M32 56V32h24M584 32h24v24M32 304v24h24M584 328h24v-24" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="155" y="45" width="180" height="270" rx="24" fill="#141414" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="245" cy="100" r="24" fill="none" stroke="#00D2C4" stroke-width="3"/>
+  <path d="M205 145h80M205 165h55M205 195h80M205 215h65" stroke="#8A919E" stroke-width="4" stroke-linecap="round"/>
+  <rect x="185" y="250" width="35" height="30" fill="none" stroke="#00D2C4" stroke-width="2"/>
+  <rect x="230" y="250" width="35" height="30" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="275" y="250" width="35" height="30" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <path d="M410 95h130M410 155h130M410 215h130M410 275h130" stroke="#6E7582" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="455" cy="95" r="10" fill="#00D2C4"/>
+  <circle cx="505" cy="155" r="10" fill="#00D2C4"/>
+  <circle cx="440" cy="215" r="10" fill="#00D2C4"/>
+  <circle cx="520" cy="275" r="10" fill="#00D2C4"/>
+</svg>

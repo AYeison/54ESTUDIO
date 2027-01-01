@@ -128,6 +128,19 @@
   border-bottom: 1px solid var(--line);
 }
 
+.lesson-visual {
+  max-width: 640px;
+  margin: 24px 0 28px;
+}
+
+.lesson-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line-soft);
+  background: var(--surface-2);
+}
+
 .lesson-kicker {
   color: var(--accent);
   margin-bottom: 14px;
@@ -350,6 +363,10 @@
 }
 
 @media (max-width: 520px) {
+  .lesson-visual {
+    margin: 20px 0 24px;
+  }
+
   .course-sidebar {
     padding: 20px;
   }

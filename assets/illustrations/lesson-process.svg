@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Proceso de entrega en cinco días</title>
+  <rect width="640" height="360" fill="#0D0D0D"/>
+  <path d="M32 56V32h24M584 32h24v24M32 304v24h24M584 328h24v-24" fill="none" stroke="#6E7582" stroke-width="2"/>
+  <rect x="230" y="45" width="180" height="90" rx="8" fill="#141414" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M230 75h180M270 35v20M370 35v20" stroke="#6E7582" stroke-width="3"/>
+  <path d="M255 100h130" stroke="#00D2C4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M80 205h480" stroke="#6E7582" stroke-width="4" stroke-linecap="round"/>
+  <path d="m550 190 20 15-20 15" fill="none" stroke="#00D2C4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="100" cy="205" r="20" fill="#00D2C4"/>
+  <circle cx="220" cy="205" r="20" fill="#141414" stroke="#00D2C4" stroke-width="3"/>
+  <circle cx="340" cy="205" r="20" fill="#141414" stroke="#00D2C4" stroke-width="3"/>
+  <circle cx="460" cy="205" r="20" fill="#141414" stroke="#00D2C4" stroke-width="3"/>
+  <circle cx="570" cy="205" r="20" fill="#00D2C4"/>
+  <path d="M100 250v25M220 250v25M340 250v25M460 250v25M570 250v25" stroke="#6E7582" stroke-width="3"/>
+  <path d="M75 290h50M195 290h50M315 290h50M435 290h50M545 290h50" stroke="#8A919E" stroke-width="4" stroke-linecap="round"/>
+</svg>
